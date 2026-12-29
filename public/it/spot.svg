@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="it" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title description" font-family="Helvetica Neue,Arial,sans-serif">
+<title id="title">Alle nove era già sopra zero</title><desc id="description">Le sei misure usate per la media oraria delle 09:00 del 1° gennaio 2022.</desc>
+<rect width="1200" height="1200" fill="white"/>
+<svg class="taza-mast" lang="it" xmlns="http://www.w3.org/2000/svg" width="1200" height="81" viewBox="0 0 1200 81" style="display:block;direction:ltr" role="img" aria-label="taza.ae · Taza Research · Canton Ticino  ·  Otto inverni · METEO">
+ <rect width="1200" height="81" fill="#0E2A33"/><svg x="36" y="9" width="63" height="63" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0E2A33"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></svg>
+ <text data-mast="logo" x="105" y="53" letter-spacing="-1.5" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:43px;font-weight:750;fill:#FFF">taza.<tspan style="fill:#E4572E">ae</tspan></text>
+ <path d="M267 16V65" stroke="#446169" stroke-width="1.5"/>
+ <g text-anchor="start" direction="ltr">
+ <text data-mast="title" x="293" y="36"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:26px;font-weight:650;fill:#FFF">Taza Research</text>
+ <text data-mast="detail" x="293" y="63"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:450;fill:#B8D9D5">Canton Ticino  ·  Otto inverni</text></g>
+ <text data-mast="label" x="1150" y="49" text-anchor="end" letter-spacing="1.8" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:650;fill:#F2F6F4">METEO</text></svg>
+
+<text x="49" y="160" font-size="49" font-weight="760" fill="#102B35" text-anchor="start" letter-spacing="-1.7">Alle nove era già sopra zero</text>
+<text x="50" y="210" font-size="25" font-weight="540" fill="#46636D" text-anchor="start" letter-spacing="0">A Magadino / Cadenazzo il 1° gennaio 2022 solo l’ultima delle sei misure ha superato lo zero.</text>
+<text x="50" y="247" font-size="25" font-weight="540" fill="#46636D" text-anchor="start" letter-spacing="0">La media dell’ora terminata alle 09:00 era −0,5 °C. Il valore istantaneo alle 09:00 era +0,3 °C.</text>
+<text x="50" y="320" font-size="30" font-weight="740" fill="#102B35" text-anchor="start" letter-spacing="0">Temperatura dell’aria a 2 m dal suolo</text>
+<text x="1150" y="320" font-size="23" font-weight="570" fill="#46636D" text-anchor="end" letter-spacing="0">Magadino / Cadenazzo · 203 m</text>
+<path d="M68 449 L1130 449" stroke="#46636D" stroke-width="2" fill="none"/>
+<text x="93" y="436" font-size="22" font-weight="570" fill="#46636D" text-anchor="start" letter-spacing="0">0 °C</text>
+<rect x="127" y="449" width="82" height="39" rx="4" fill="#00766E"/>
+<text x="168" y="527" font-size="29" font-weight="720" fill="#00766E" text-anchor="middle" letter-spacing="0">−0,3°</text>
+<text x="168" y="689" font-size="25" font-weight="640" fill="#46636D" text-anchor="middle" letter-spacing="0">08:10</text>
+<rect x="300" y="449" width="82" height="78" rx="4" fill="#00766E"/>
+<text x="341" y="566" font-size="29" font-weight="720" fill="#00766E" text-anchor="middle" letter-spacing="0">−0,6°</text>
+<text x="341" y="689" font-size="25" font-weight="640" fill="#46636D" text-anchor="middle" letter-spacing="0">08:20</text>
+<rect x="473" y="449" width="82" height="117" rx="4" fill="#00766E"/>
+<text x="514" y="605" font-size="29" font-weight="720" fill="#00766E" text-anchor="middle" letter-spacing="0">−0,9°</text>
+<text x="514" y="689" font-size="25" font-weight="640" fill="#46636D" text-anchor="middle" letter-spacing="0">08:30</text>
+<rect x="646" y="449" width="82" height="26" rx="4" fill="#00766E"/>
+<text x="687" y="514" font-size="29" font-weight="720" fill="#00766E" text-anchor="middle" letter-spacing="0">−0,2°</text>
+<text x="687" y="689" font-size="25" font-weight="640" fill="#46636D" text-anchor="middle" letter-spacing="0">08:40</text>
+<rect x="819" y="449" width="82" height="143" rx="4" fill="#00766E"/>
+<text x="860" y="631" font-size="29" font-weight="720" fill="#00766E" text-anchor="middle" letter-spacing="0">−1,1°</text>
+<text x="860" y="689" font-size="25" font-weight="640" fill="#46636D" text-anchor="middle" letter-spacing="0">08:50</text>
+<rect x="992" y="410" width="82" height="39" rx="4" fill="#BD441B"/>
+<text x="1033" y="396" font-size="29" font-weight="720" fill="#BD441B" text-anchor="middle" letter-spacing="0">+0,3°</text>
+<text x="1033" y="689" font-size="25" font-weight="640" fill="#46636D" text-anchor="middle" letter-spacing="0">09:00</text>
+<rect x="50" y="732" width="1100" height="263" rx="18" fill="#F0F6F4"/>
+<text x="74" y="783" font-size="25" font-weight="640" fill="#46636D" text-anchor="start" letter-spacing="0">1° gennaio 2022 · CET</text>
+<text x="750" y="783" font-size="25" font-weight="640" fill="#46636D" text-anchor="end" letter-spacing="0">Media oraria</text>
+<text x="1115" y="783" font-size="25" font-weight="640" fill="#46636D" text-anchor="end" letter-spacing="0">Alle 09:00</text>
+<path d="M77 804 L1123 804" stroke="#CEDEDB" stroke-width="1" fill="none"/>
+<text x="76" y="843" font-size="26" font-weight="630" fill="#102B35" text-anchor="start" letter-spacing="0">Magadino / Cadenazzo</text>
+<text x="750" y="843" font-size="29" font-weight="730" fill="#00766E" text-anchor="end" letter-spacing="0">−0,5 °C</text>
+<text x="1115" y="843" font-size="29" font-weight="730" fill="#BD441B" text-anchor="end" letter-spacing="0">+0,3 °C</text>
+<path d="M77 862 L1123 862" stroke="#CEDEDB" stroke-width="1" fill="none"/>
+<text x="76" y="901" font-size="26" font-weight="630" fill="#102B35" text-anchor="start" letter-spacing="0">Locarno / Monti</text>
+<text x="750" y="901" font-size="29" font-weight="730" fill="#00766E" text-anchor="end" letter-spacing="0">+12,5 °C</text>
+<text x="1115" y="901" font-size="29" font-weight="730" fill="#BD441B" text-anchor="end" letter-spacing="0">+12,6 °C</text>
+<path d="M77 920 L1123 920" stroke="#CEDEDB" stroke-width="1" fill="none"/>
+<text x="76" y="959" font-size="26" font-weight="630" fill="#102B35" text-anchor="start" letter-spacing="0">Cimetta</text>
+<text x="750" y="959" font-size="29" font-weight="730" fill="#00766E" text-anchor="end" letter-spacing="0">+13,2 °C</text>
+<text x="1115" y="959" font-size="29" font-weight="730" fill="#BD441B" text-anchor="end" letter-spacing="0">+14,4 °C</text>
+<text x="50" y="1036" font-size="22" font-weight="540" fill="#46636D" text-anchor="start" letter-spacing="0">MeteoSvizzera usa sei valori a intervalli di dieci minuti. L’ultimo dà l’orario alla media.</text>
+<text x="50" y="1065" font-size="22" font-weight="540" fill="#46636D" text-anchor="start" letter-spacing="0">Fra vetta e piano lo scarto era di 13,7 °C per la media oraria e di 14,1 °C per l’ultima misura.</text>
+<path d="M50 1083 L1150 1083" stroke="#CEDEDB" stroke-width="2" fill="none"/>
+<text x="50" y="1120" font-size="25" font-weight="740" fill="#102B35" text-anchor="start" letter-spacing="0">Taza Research</text>
+<text x="1150" y="1120" font-size="23" font-weight="550" fill="#46636D" text-anchor="end" letter-spacing="0">Fonte: MeteoSvizzera  ·  SwissMetNet  ·  CC BY 4.0</text>
+<text x="50" y="1161" font-size="22" font-weight="600" fill="#00766E" text-anchor="start" letter-spacing="0">taza.ae/research/satellite/ticino-winter-temperatures/</text>
+<text x="1150" y="1161" font-size="22" font-weight="600" fill="#46636D" text-anchor="end" letter-spacing="0">2018/19 – 2025/26</text>
+</svg>

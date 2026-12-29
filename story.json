@@ -1,0 +1,70 @@
+{
+  "id": "ticino-winter-temperatures",
+  "category": "Weather lab",
+  "title": "Cimetta was warmer than Magadino in 112 hourly averages in a row",
+  "dek": "On New Year’s Day 2022, the hour ending at 09:00 averaged −0.5 °C on the Ticino plain and +13.2 °C on a ridge 1,458 metres higher. It was the ridge’s biggest lead in eight winters.",
+  "period": "Winters 2018/19 to 2025/26",
+  "stat": "112",
+  "unit": "consecutive hourly means higher at Cimetta than at Magadino / Cadenazzo across New Year 2022",
+  "question": "The minimum gap changes the story",
+  "alt": "Across New Year 2022, 112 hourly means in a row were higher at Cimetta than at Magadino / Cadenazzo. The gap peaked at 13.7 °C for the hour ending at 09:00 on 1 January.",
+  "caption": "Each bar is an hourly mean at Cimetta minus the mean at Magadino / Cadenazzo. The chart runs from 0 to 15 °C. Times mark the end of each hour in central European time.",
+  "sections": [
+    {
+      "title": "Follow the gap across New Year",
+      "paragraphs": [
+        "At 23:00 on 29 December 2021 the air at Magadino / Cadenazzo averaged 8.2 °C over the preceding hour. At Cimetta it averaged 7.8 °C. One hour later the order had flipped. At the next 111 hourly checks the higher station was still warmer.",
+        "At 15:00 on 3 January the margin was down to 0.4 °C. The following hour the plain led by exactly the same amount. We found no longer run in 17,328 matched winter hours. The next longest was 95 hourly averages in December 2024."
+      ]
+    },
+    {
+      "title": "The minimum gap changes the story",
+      "paragraphs": [
+        "The New Year run included hours with a margin of just 0.4 °C. Require a full degree and another winter comes first. From 16 to 20 December 2023, the ridge led by at least 1 °C for 91 consecutive hourly means. At that threshold the New Year run breaks into shorter pieces, the longest of them 86 hours."
+      ]
+    },
+    {
+      "title": "Below zero on average, above zero at nine",
+      "paragraphs": [
+        "The widest lead in hourly averages for Cimetta came on 1 January 2022. The hour ending at 09:00 averaged −0.5 °C on the plain and +13.2 °C on the ridge. Locarno / Monti, just 164 metres above the plain station, averaged +12.5 °C.",
+        "We checked all six readings behind each of those hourly means. At Magadino five were below zero. The last was +0.3 °C, and at that instant Cimetta read +14.4 °C. A report of −0.5 °C at precisely 09:00 would miss that change."
+      ]
+    },
+    {
+      "title": "304 mornings, 38 afternoons",
+      "paragraphs": [
+        "Across 722 winter dates the ridge led most often in the hour ending at 08:00 and least often in the hour ending at 15:00. We picked these hours after comparing all 24. Every one of the 38 afternoon leads fell on a date with a morning lead.",
+        "In February the ridge led on 98 mornings and the plain led on all 226 afternoons at 15:00. Move the afternoon comparison back one hour and Cimetta led on three dates. Even a one-hour shift matters."
+      ]
+    }
+  ],
+  "method": "We matched hourly means of air temperature 2 metres above ground at MAG, OTL and CIM for every December, January and February from 2018/19 through 2025/26. All 51,984 hourly means were present. The period begins after MeteoSwiss changed how it aggregates hourly observations in 2018. SwissMetNet labels each hourly mean (tre200h0) in UTC at the end of six successive ten-minute observations. The 08:00 UTC label covers readings from 07:10 to 08:00 UTC, or 08:10 to 09:00 CET. We assign 24:00 to the date whose last hour just ended. It is midnight on the following date.",
+  "limits": "The stations at Cimetta and Magadino / Cadenazzo are 11.8 km apart horizontally. Their elevation difference is 1,458 metres. Locarno / Monti sits on a south-facing slope 3.2 km from Cimetta. None of these sites samples the air directly above another. A warmer ridge is consistent with an inversion, but the three readings alone cannot establish the vertical profile or explain the weather. We subtracted the published means at one decimal place. Ties end a positive run, as do the gaps between winters. The run of 112 hourly means and the largest positive difference were selected from the whole sample. In the other direction the plain led by as much as 14.9 °C. The series describes these stations and dates only. It cannot establish a climate trend or uninterrupted warmth within each hour.",
+  "credit": "Taza Research. Source: MeteoSwiss · SwissMetNet MAG, OTL, CIM · CC BY 4.0.",
+  "sources": [
+    {
+      "name": "SwissMetNet · MeteoSwiss",
+      "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.meteoschweiz.ogd-smn"
+    },
+    {
+      "name": "Stations and coordinates",
+      "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ogd-smn_meta_stations.csv"
+    },
+    {
+      "name": "Parameters and units",
+      "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ogd-smn_meta_parameters.csv"
+    },
+    {
+      "name": "Time intervals",
+      "url": "https://opendatadocs.meteoswiss.ch/general/download"
+    },
+    {
+      "name": "Data licence",
+      "url": "https://opendatadocs.meteoswiss.ch/general/terms-of-use"
+    },
+    {
+      "name": "Alpine climate bulletin · pp. 10–11 · IT",
+      "url": "https://www.meteosvizzera.admin.ch/dam/jcr%3Ad951c86e-34d3-46a1-acb7-b1e172e56d4f/alpenbulletin_winter-2026_IT_20260527_HighRes.pdf#page=10"
+    }
+  ]
+}

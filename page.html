@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="$lang"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$title | Taza Research</title>
+<meta name="description" content="$seo">
+<link rel="canonical" href="$url">
+<link rel="alternate" hreflang="en" href="$homeUrl">
+<link rel="alternate" hreflang="it" href="$itUrl">
+<link rel="alternate" hreflang="x-default" href="$homeUrl">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Taza Research">
+<meta property="og:title" content="$title"><meta property="og:description" content="$seo">
+<meta property="og:url" content="$url"><meta property="og:locale" content="$locale"><meta property="og:locale:alternate" content="$otherLocale">
+<meta property="og:image" content="$imageUrl"><meta property="og:image:width" content="2400"><meta property="og:image:height" content="2400"><meta property="og:image:alt" content="$mainAlt">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="$title"><meta name="twitter:description" content="$seo"><meta name="twitter:image" content="$imageUrl"><meta name="twitter:image:alt" content="$mainAlt">
+<script type="application/ld+json">$schema</script>
+<style>
+$style
+</style>
+</head><body id="top">
+<a class="skip" href="#main">$skip</a>
+<header><a href="https://taza.ae/research/">$mast</a></header>
+<main id="main">
+<nav><a href="https://taza.ae/research/">← $home</a><div class="links"><a href="#runs">$runs</a><a href="#compare">$compare</a><a href="#methods">$method</a><a href="#graphics">$data</a></div>
+<div id="langs">$langsNav</div></nav>
+<article>
+<section class="hero"><div><div class="tag">$bar</div>
+<h1>$title</h1><p class="dek">$dek</p>
+<div class="meta">Taza Research &nbsp; · &nbsp; <time datetime="2026-12-29">$date</time></div></div><figure class="jan"><h3>$heroChart</h3><p>$heroNote</p>$janRows</figure></section>
+<section id="runs">
+<div class="head"><span>01</span><h2>$runTitle</h2></div>
+<p class="measure">$runIntro</p>
+<div class="panel">
+<div class="controls js"><label>$threshold<select id="thresh">$thresholdOptions</select></label>
+<label>$winter<select id="winter">$winters</select></label><label>$event<select id="event"></select></label></div>
+<div class="row runInfo"><strong id="count">$runSummary</strong><span id="extent">$runDates</span></div>
+<div id="bars" class="bars" role="img" aria-label="$mainAlt">$initialBars</div>
+<div class="ends"><span id="fromDay">$startLabel</span><span id="toDay">$endLabel</span></div>
+<div class="js"><input aria-label="$runLabel" type="range" id="scrub" min="1" max="112" value="58"><p class="fine">$runNote</p></div>
+<div class="row runHeading"><button type="button" class="js" id="earlier" aria-label="$prev">←</button>
+<strong id="selectedTime">01.01.2022 · 09:00 CET</strong>
+<button type="button" class="js" id="later" aria-label="$next">→</button></div>
+<div class="cards" id="readout" aria-live="polite">
+<div><span>$plain · 203 m</span><b>Magadino / Cadenazzo</b><strong id="mag">$mag</strong></div>
+<div><span>$slope · 367 m</span><b>Locarno / Monti</b><strong id="otl">$otl</strong></div>
+<div><span>$ridge · $altitude m</span><b>Cimetta</b><strong id="cim">$cim</strong></div>
+<div class="gap"><span>CIM − MAG</span><b>$gap</b><strong id="diff">$peakVal</strong></div>
+</div>
+<div class="tools js"><button id="saveRun">$download · CSV ↓</button><button id="resetRun">$reset</button><a id="linkRun" href="#runs">$share</a></div>
+<details><summary>$runTable</summary><div class="scroll"><table><thead><tr><th scope="col">CET</th><th scope="col">MAG</th><th scope="col">OTL</th><th scope="col">CIM</th><th scope="col">Δ °C</th></tr></thead><tbody id="runData">$runData</tbody></table></div></details>
+</div>
+<div class="columns"><p>$lead</p><p>$lead2</p></div>
+<div class="columns secondary"><div><h3>$edit</h3><p>$cuts</p></div>
+<div><table><caption>$tableThreshold</caption><thead><tr><th scope="col">Δ °C</th><th scope="col">$length</th><th scope="col">$first</th><th scope="col">$last</th></tr></thead>
+<tbody>$longest</tbody></table><p class="fine">$tableNote</p></div></div>
+</section>
+<section id="newyear">
+<div class="head"><span>02</span><h2>$spotTitle</h2></div>
+<div class="columns align"><div><p>$spotIntro</p><p>$spotText</p></div>
+<div><table><caption>$instants</caption><thead><tr><th scope="col">CET</th><th scope="col">MAG</th><th scope="col">OTL</th><th scope="col">CIM</th></tr></thead><tbody>$spotRows</tbody><tfoot>$meanRow</tfoot></table></div></div>
+</section>
+<section id="compare">
+<div class="head"><span>03</span><h2>$clockTitle</h2></div>
+<div class="columns"><p>$clockIntro</p><p>$clockText</p></div>
+<div class="panel">
+<h3>$compareTitle</h3>
+<p class="fine js">$compareNote</p>
+<div class="controls js"><label>$period<select id="period">$periods</select></label><label>$hourA<select id="first">$am</select></label><label>$hourB<select id="second">$pm</select></label></div>
+<div class="row"><strong>$count</strong><span id="population">722 $dates</span></div>
+<div id="clock" class="clock">$initialClock</div>
+<p class="fine">$fullClock</p>
+<details><summary>$details</summary><div class="scroll"><table><thead><tr><th scope="col">CET</th><th scope="col">$split</th><th scope="col">$tie</th><th scope="col">$site</th></tr></thead><tbody id="clockTable">$hourRows</tbody></table></div></details>
+<div class="columns align compareBox">
+<div>
+<h3>$paired</h3><p class="fine js">$matrixNote</p>
+<table class="matrix" id="cross">$matrix</table>
+</div>
+<div class="js">
+<h3>$pick</h3>
+<div class="row"><button type="button" id="clear">$allDates</button><span id="matching"></span></div>
+<div class="daySwitch"><button type="button" id="prev" aria-label="$prev">←</button><select id="day" aria-label="$dateLabel"></select><button type="button" id="next" aria-label="$next">→</button></div>
+<table id="reading" aria-live="polite"></table>
+</div></div>
+<div class="tools js"><button id="saveSelection">$download · CSV ↓</button><button id="reset">$reset</button><a id="linkClock" href="#compare">$share</a></div>
+</div>
+<details open><summary>$seasonTable</summary>
+<p class="fine">$tableNote</p>
+<table class="year"><thead><tr><th scope="col">$winter</th><th scope="col">$dates</th><th scope="col">08:00</th><th scope="col">15:00</th><th scope="col">$both</th></tr></thead><tbody>$seasonRows</tbody><tfoot>$seasonTotal</tfoot></table></details>
+</section>
+<section id="methods">
+<div class="head"><span>04</span><h2>$inversion</h2></div>
+<div class="columns"><p>$why <a href="$contextUrl">$bulletin</a></p><p>$limits</p></div>
+<h3>$methodTitle</h3>
+<div class="columns"><div><p>$methodText</p><p>$timeText</p></div><div><p>$choice</p><p><a href="$git/blob/v1.0.0/docs/method.md">$notes · EN ↗</a></p></div></div>
+</section>
+<section id="graphics">
+<div class="head"><span>05</span><h2>$reuse</h2></div>
+<div class="posters">$gallery</div>
+<div class="columns secondary">
+<div><h3>$data</h3><div class="downloads">$csvLinks</div>
+<p><a href="$git">$code · GitHub</a> &nbsp; <a href="$hf">Hugging Face</a></p>
+<!--archive-link-->
+</div>
+<div id="reuse"><h3>$sources</h3><p>$credit</p>
+<div class="credit">Taza Research · <a href="$url">$title</a><br>$credits · SwissMetNet MAG, OTL, CIM · <a href="$cc">CC BY 4.0</a></div>
+<ul>$sourceList</ul>
+<p class="fine">$usage</p><p class="fine"><a href="https://taza.ae/research/press/sources/access.json">$list</a> · <a href="https://taza.ae/terms/#research-feeds">$terms</a></p>
+</div></div>
+</section>
+<section class="tail"><h3>$further</h3><p><a href="https://taza.ae/research/satellite/lucerne-pilatus-sunshine/">$link</a> <span class="fine"> · $langs</span></p></section>
+</article></main>
+<footer class="row"><a href="https://taza.ae/research/">Taza Research</a><a href="#top">$top ↑</a></footer>
+<script>
+const series=$series;
+const labels=$labels;
+$app
+</script></body></html>

@@ -1,0 +1,25 @@
+end_hour_cet,dates,cim_warmer,tie,mag_warmer,cim_at_least_1c_warmer,cim_at_least_3c_warmer,cim_at_least_5c_warmer,mag_below_zero_cim_above_zero,mag_below_otl_below_cim,median_cim_minus_mag_c,maximum_cim_minus_mag_c,dates_at_maximum,source
+1,722,250,4,468,208,149,88,120,63,-2.60,12.5,2,Source: MeteoSwiss
+2,722,254,8,460,218,157,91,136,63,-2.40,12.3,1,Source: MeteoSwiss
+3,722,276,6,440,232,169,99,144,75,-2.20,12.8,1,Source: MeteoSwiss
+4,722,275,3,444,235,176,110,151,76,-2.00,13.2,1,Source: MeteoSwiss
+5,722,286,4,432,250,180,114,163,87,-1.70,12.6,1,Source: MeteoSwiss
+6,722,293,4,425,256,188,123,167,88,-1.55,12.6,1,Source: MeteoSwiss
+7,722,303,5,414,258,197,123,169,92,-1.30,12.8,1,Source: MeteoSwiss
+8,722,304,6,412,265,191,131,174,97,-1.20,13.1,1,Source: MeteoSwiss
+9,722,299,2,421,271,189,121,157,94,-1.30,13.7,1,Source: MeteoSwiss
+10,722,252,5,465,218,152,89,109,72,-2.30,13.0,2,Source: MeteoSwiss
+11,722,167,1,554,140,86,49,31,63,-4.20,11.3,1,Source: MeteoSwiss
+12,722,103,4,615,81,46,19,1,44,-5.40,8.7,1,Source: MeteoSwiss
+13,722,69,2,651,53,20,5,0,28,-6.25,6.7,1,Source: MeteoSwiss
+14,722,46,3,673,28,12,2,0,18,-6.90,5.9,1,Source: MeteoSwiss
+15,722,38,1,683,28,10,0,0,17,-7.20,4.9,1,Source: MeteoSwiss
+16,722,60,0,662,46,24,11,0,18,-6.90,7.3,2,Source: MeteoSwiss
+17,722,76,0,646,63,42,16,0,22,-6.20,8.3,2,Source: MeteoSwiss
+18,722,114,3,605,90,57,26,7,25,-5.40,9.8,1,Source: MeteoSwiss
+19,722,144,4,574,119,70,41,26,32,-4.50,10.6,1,Source: MeteoSwiss
+20,722,175,6,541,144,89,53,54,34,-3.95,11.6,1,Source: MeteoSwiss
+21,722,199,8,515,165,106,61,68,44,-3.60,11.9,1,Source: MeteoSwiss
+22,722,212,4,506,178,120,68,80,42,-3.25,11.4,1,Source: MeteoSwiss
+23,722,225,5,492,189,127,72,97,45,-3.00,12.6,1,Source: MeteoSwiss
+24,722,227,7,488,195,135,78,108,56,-2.80,12.1,1,Source: MeteoSwiss

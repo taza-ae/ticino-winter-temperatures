@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="it" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title description" font-family="Helvetica Neue,Arial,sans-serif">
+<title id="title">Cimetta più calda 304 volte alle 08:00</title><desc id="description">Giorni con media oraria più alta in vetta per ora e per mese.</desc>
+<rect width="1200" height="1200" fill="white"/>
+<svg class="taza-mast" lang="it" xmlns="http://www.w3.org/2000/svg" width="1200" height="81" viewBox="0 0 1200 81" style="display:block;direction:ltr" role="img" aria-label="taza.ae · Taza Research · Canton Ticino  ·  Otto inverni · METEO">
+ <rect width="1200" height="81" fill="#0E2A33"/><svg x="36" y="9" width="63" height="63" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0E2A33"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></svg>
+ <text data-mast="logo" x="105" y="53" letter-spacing="-1.5" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:43px;font-weight:750;fill:#FFF">taza.<tspan style="fill:#E4572E">ae</tspan></text>
+ <path d="M267 16V65" stroke="#446169" stroke-width="1.5"/>
+ <g text-anchor="start" direction="ltr">
+ <text data-mast="title" x="293" y="36"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:26px;font-weight:650;fill:#FFF">Taza Research</text>
+ <text data-mast="detail" x="293" y="63"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:450;fill:#B8D9D5">Canton Ticino  ·  Otto inverni</text></g>
+ <text data-mast="label" x="1150" y="49" text-anchor="end" letter-spacing="1.8" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:650;fill:#F2F6F4">METEO</text></svg>
+
+<text x="49" y="160" font-size="49" font-weight="760" fill="#102B35" text-anchor="start" letter-spacing="-1.7">Cimetta più calda 304 volte alle 08:00</text>
+<text x="50" y="210" font-size="24" font-weight="520" fill="#46636D" text-anchor="start" letter-spacing="0">Alle 15:00 Cimetta (1 661 m) ha superato Magadino / Cadenazzo (203 m) solo in 38 casi.</text>
+<text x="50" y="249" font-size="24" font-weight="520" fill="#46636D" text-anchor="start" letter-spacing="0">In tutti e 38 i giorni era già più calda alle 08:00. Si confrontano le medie dell’ora appena finita.</text>
+<text x="50" y="315" font-size="31" font-weight="730" fill="#102B35" text-anchor="start" letter-spacing="0">Giorni con la vetta più calda su 722</text>
+<text x="1150" y="315" font-size="22" font-weight="600" fill="#46636D" text-anchor="end" letter-spacing="0">Fine dell’ora · CET</text>
+<path d="M112 675.0 L1143 675.0" stroke="#CEDEDB" stroke-width="1" fill="none"/>
+<text x="97" y="682.0" font-size="21" font-weight="560" fill="#46636D" text-anchor="end" letter-spacing="0">0</text>
+<path d="M112 581.0 L1143 581.0" stroke="#CEDEDB" stroke-width="1" fill="none"/>
+<text x="97" y="588.0" font-size="21" font-weight="560" fill="#46636D" text-anchor="end" letter-spacing="0">100</text>
+<path d="M112 487.0 L1143 487.0" stroke="#CEDEDB" stroke-width="1" fill="none"/>
+<text x="97" y="494.0" font-size="21" font-weight="560" fill="#46636D" text-anchor="end" letter-spacing="0">200</text>
+<path d="M112 393.0 L1143 393.0" stroke="#CEDEDB" stroke-width="1" fill="none"/>
+<text x="97" y="400.0" font-size="21" font-weight="560" fill="#46636D" text-anchor="end" letter-spacing="0">300</text>
+<rect x="114" y="440.0" width="35" height="235.0" rx="3" fill="#77BAAD"/>
+<text x="131.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">01</text>
+<rect x="157" y="436.24" width="35" height="238.76" rx="3" fill="#77BAAD"/>
+<text x="174.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">02</text>
+<rect x="200" y="415.56" width="35" height="259.44" rx="3" fill="#77BAAD"/>
+<text x="217.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">03</text>
+<rect x="243" y="416.5" width="35" height="258.5" rx="3" fill="#77BAAD"/>
+<text x="260.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">04</text>
+<rect x="286" y="406.16" width="35" height="268.84" rx="3" fill="#77BAAD"/>
+<text x="303.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">05</text>
+<rect x="329" y="399.58000000000004" width="35" height="275.41999999999996" rx="3" fill="#77BAAD"/>
+<text x="346.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">06</text>
+<rect x="372" y="390.18" width="35" height="284.82" rx="3" fill="#77BAAD"/>
+<text x="389.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">07</text>
+<rect x="415" y="389.24" width="35" height="285.76" rx="3" fill="#00766E"/>
+<text x="432.5" y="709" font-size="20" font-weight="730" fill="#102B35" text-anchor="middle" letter-spacing="0">08</text>
+<text x="432.5" y="374.24" font-size="26" font-weight="750" fill="#00766E" text-anchor="middle" letter-spacing="0">304</text>
+<rect x="458" y="393.94" width="35" height="281.06" rx="3" fill="#77BAAD"/>
+<text x="475.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">09</text>
+<rect x="501" y="438.12" width="35" height="236.88" rx="3" fill="#77BAAD"/>
+<text x="518.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="544" y="518.02" width="35" height="156.98" rx="3" fill="#77BAAD"/>
+<text x="561.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="587" y="578.1800000000001" width="35" height="96.82" rx="3" fill="#77BAAD"/>
+<text x="604.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="630" y="610.14" width="35" height="64.86" rx="3" fill="#77BAAD"/>
+<text x="647.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="673" y="631.76" width="35" height="43.239999999999995" rx="3" fill="#77BAAD"/>
+<text x="690.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="716" y="639.28" width="35" height="35.72" rx="3" fill="#BD441B"/>
+<text x="733.5" y="709" font-size="20" font-weight="730" fill="#102B35" text-anchor="middle" letter-spacing="0">15</text>
+<text x="733.5" y="624.28" font-size="26" font-weight="750" fill="#BD441B" text-anchor="middle" letter-spacing="0">38</text>
+<rect x="759" y="618.6" width="35" height="56.4" rx="3" fill="#77BAAD"/>
+<text x="776.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="802" y="603.56" width="35" height="71.44" rx="3" fill="#77BAAD"/>
+<text x="819.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="845" y="567.84" width="35" height="107.16" rx="3" fill="#77BAAD"/>
+<text x="862.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="888" y="539.64" width="35" height="135.35999999999999" rx="3" fill="#77BAAD"/>
+<text x="905.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="931" y="510.5" width="35" height="164.5" rx="3" fill="#77BAAD"/>
+<text x="948.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="974" y="487.94" width="35" height="187.06" rx="3" fill="#77BAAD"/>
+<text x="991.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="1017" y="475.72" width="35" height="199.28" rx="3" fill="#77BAAD"/>
+<text x="1034.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">22</text>
+<rect x="1060" y="463.5" width="35" height="211.5" rx="3" fill="#77BAAD"/>
+<text x="1077.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="1103" y="461.62" width="35" height="213.38" rx="3" fill="#77BAAD"/>
+<text x="1120.5" y="709" font-size="20" font-weight="500" fill="#102B35" text-anchor="middle" letter-spacing="0">24</text>
+<rect x="50" y="748" width="1100" height="240" rx="18" fill="#F0F6F4"/>
+<text x="78" y="792" font-size="29" font-weight="730" fill="#102B35" text-anchor="start" letter-spacing="0">A febbraio si passa da 98 mattine a zero pomeriggi</text>
+<text x="235" y="850" font-size="23" font-weight="600" fill="#46636D" text-anchor="middle" letter-spacing="0">Dicembre · 248 giorni</text>
+<text x="164" y="913" font-size="45" font-weight="730" fill="#00766E" text-anchor="middle" letter-spacing="0">108</text>
+<text x="164" y="951" font-size="22" font-weight="610" fill="#46636D" text-anchor="middle" letter-spacing="0">08:00</text>
+<text x="306" y="913" font-size="45" font-weight="730" fill="#BD441B" text-anchor="middle" letter-spacing="0">27</text>
+<text x="306" y="951" font-size="22" font-weight="610" fill="#46636D" text-anchor="middle" letter-spacing="0">15:00</text>
+<path d="M417.5 824 L417.5 964" stroke="#CEDEDB" stroke-width="2" fill="none"/>
+<text x="600" y="850" font-size="23" font-weight="600" fill="#46636D" text-anchor="middle" letter-spacing="0">Gennaio · 248 giorni</text>
+<text x="529" y="913" font-size="45" font-weight="730" fill="#00766E" text-anchor="middle" letter-spacing="0">98</text>
+<text x="529" y="951" font-size="22" font-weight="610" fill="#46636D" text-anchor="middle" letter-spacing="0">08:00</text>
+<text x="671" y="913" font-size="45" font-weight="730" fill="#BD441B" text-anchor="middle" letter-spacing="0">11</text>
+<text x="671" y="951" font-size="22" font-weight="610" fill="#46636D" text-anchor="middle" letter-spacing="0">15:00</text>
+<path d="M782.5 824 L782.5 964" stroke="#CEDEDB" stroke-width="2" fill="none"/>
+<text x="965" y="850" font-size="23" font-weight="600" fill="#46636D" text-anchor="middle" letter-spacing="0">Febbraio · 226 giorni</text>
+<text x="894" y="913" font-size="45" font-weight="730" fill="#00766E" text-anchor="middle" letter-spacing="0">98</text>
+<text x="894" y="951" font-size="22" font-weight="610" fill="#46636D" text-anchor="middle" letter-spacing="0">08:00</text>
+<text x="1036" y="913" font-size="45" font-weight="730" fill="#BD441B" text-anchor="middle" letter-spacing="0">0</text>
+<text x="1036" y="951" font-size="22" font-weight="610" fill="#46636D" text-anchor="middle" letter-spacing="0">15:00</text>
+<text x="50" y="1033" font-size="22" font-weight="560" fill="#46636D" text-anchor="start" letter-spacing="0">Le ore evidenziate hanno il conteggio più alto e più basso. I risultati variano con l’ora scelta.</text>
+<text x="50" y="1062" font-size="22" font-weight="560" fill="#46636D" text-anchor="start" letter-spacing="0">A febbraio Cimetta era più calda tre volte alle 14:00. Le stazioni distano 11,8 km.</text>
+<path d="M50 1083 L1150 1083" stroke="#CEDEDB" stroke-width="2" fill="none"/>
+<text x="50" y="1120" font-size="25" font-weight="740" fill="#102B35" text-anchor="start" letter-spacing="0">Taza Research</text>
+<text x="1150" y="1120" font-size="23" font-weight="550" fill="#46636D" text-anchor="end" letter-spacing="0">Fonte: MeteoSvizzera  ·  SwissMetNet  ·  CC BY 4.0</text>
+<text x="50" y="1161" font-size="22" font-weight="600" fill="#00766E" text-anchor="start" letter-spacing="0">taza.ae/research/satellite/ticino-winter-temperatures/</text>
+<text x="1150" y="1161" font-size="22" font-weight="600" fill="#46636D" text-anchor="end" letter-spacing="0">2018/19 – 2025/26</text>
+</svg>

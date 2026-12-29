@@ -1,0 +1,9 @@
+winter,first_hour_cet,second_hour_cet,dates,cim_warmer_first,cim_warmer_second,cim_then_cim,cim_then_tie,cim_then_mag,tie_then_cim,tie_then_tie,tie_then_mag,mag_then_cim,mag_then_tie,mag_then_mag,source
+2018/19,8,15,90,44,6,6,0,38,0,0,1,0,0,45,Source: MeteoSwiss
+2019/20,8,15,91,45,3,3,0,42,0,0,2,0,0,44,Source: MeteoSwiss
+2020/21,8,15,90,21,1,1,0,20,0,0,2,0,0,67,Source: MeteoSwiss
+2021/22,8,15,90,49,14,14,1,34,0,0,0,0,0,41,Source: MeteoSwiss
+2022/23,8,15,90,35,2,2,0,33,0,0,0,0,0,55,Source: MeteoSwiss
+2023/24,8,15,91,45,4,4,0,41,0,0,0,0,0,46,Source: MeteoSwiss
+2024/25,8,15,90,37,6,6,0,31,0,0,1,0,0,52,Source: MeteoSwiss
+2025/26,8,15,90,28,2,2,0,26,0,0,0,0,0,62,Source: MeteoSwiss

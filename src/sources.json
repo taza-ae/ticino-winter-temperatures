@@ -1,0 +1,25 @@
+{
+  "credit": "Source: MeteoSwiss",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "terms": "https://opendatadocs.meteoswiss.ch/general/terms-of-use",
+  "reference_times": "https://opendatadocs.meteoswiss.ch/general/download",
+  "collection": "https://data.geo.admin.ch/api/stac/v1/collections/ch.meteoschweiz.ogd-smn",
+  "timestamps": "UTC",
+  "encoding": "Original CP1252, semicolons. Extract UTF-8, commas.",
+  "urls": [
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ogd-smn_meta_stations.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ogd-smn_meta_parameters.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/mag/ogd-smn_mag_h_historical_2010-2019.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/mag/ogd-smn_mag_h_historical_2020-2029.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/mag/ogd-smn_mag_h_recent.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/mag/ogd-smn_mag_t_historical_2020-2029.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/otl/ogd-smn_otl_h_historical_2010-2019.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/otl/ogd-smn_otl_h_historical_2020-2029.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/otl/ogd-smn_otl_h_recent.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/otl/ogd-smn_otl_t_historical_2020-2029.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/cim/ogd-smn_cim_h_historical_2010-2019.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/cim/ogd-smn_cim_h_historical_2020-2029.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/cim/ogd-smn_cim_h_recent.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/cim/ogd-smn_cim_t_historical_2020-2029.csv"
+  ]
+}

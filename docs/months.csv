@@ -1,0 +1,4 @@
+month,first_hour_cet,second_hour_cet,dates,cim_warmer_first,cim_warmer_second,cim_then_cim,cim_then_tie,cim_then_mag,tie_then_cim,tie_then_tie,tie_then_mag,mag_then_cim,mag_then_tie,mag_then_mag,source
+12,8,15,248,108,27,27,1,80,0,0,3,0,0,137,Source: MeteoSwiss
+1,8,15,248,98,11,11,0,87,0,0,1,0,0,149,Source: MeteoSwiss
+2,8,15,226,98,0,0,0,98,0,0,2,0,0,126,Source: MeteoSwiss

@@ -1,0 +1,37 @@
+[
+  "ticino-winter-temperatures",
+  null,
+  "Cimetta was warmer than Magadino in 112 hourly averages in a row",
+  "On New Year’s Day 2022, the hour ending at 09:00 averaged −0.5 °C on the Ticino plain and +13.2 °C on a ridge 1,458 metres higher. It was the ridge’s biggest lead in eight winters.",
+  "main.png",
+  "Across New Year 2022, 112 hourly means in a row were higher at Cimetta than at Magadino / Cadenazzo. The gap peaked at 13.7 °C for the hour ending at 09:00 on 1 January.",
+  "Taza Research. Source: MeteoSwiss · SwissMetNet MAG, OTL, CIM · CC BY 4.0.",
+  "https://data.geo.admin.ch/api/stac/v1/collections/ch.meteoschweiz.ogd-smn",
+  [
+    [
+      "hours.csv",
+      17328,
+      "Three stations, hourly means"
+    ],
+    [
+      "days.csv",
+      722,
+      "08:00 and 15:00 by date"
+    ],
+    [
+      "runs.csv",
+      1171,
+      "Run lengths at four thresholds"
+    ],
+    [
+      "clock.csv",
+      24,
+      "Counts by end hour"
+    ],
+    [
+      "spot.csv",
+      6,
+      "1 January 2022 spot readings"
+    ]
+  ]
+]

@@ -1,0 +1,7 @@
+utc,time_cet,mag_c,otl_c,cim_c,cim_minus_mag_c,source
+2022-01-01T07:10Z,08:10,-0.3,11.8,13.3,13.6,Source: MeteoSwiss
+2022-01-01T07:20Z,08:20,-0.6,12.8,12.4,13.0,Source: MeteoSwiss
+2022-01-01T07:30Z,08:30,-0.9,13.6,12.6,13.5,Source: MeteoSwiss
+2022-01-01T07:40Z,08:40,-0.2,12.5,12.6,12.8,Source: MeteoSwiss
+2022-01-01T07:50Z,08:50,-1.1,11.8,14.0,15.1,Source: MeteoSwiss
+2022-01-01T08:00Z,09:00,0.3,12.6,14.4,14.1,Source: MeteoSwiss

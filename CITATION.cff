@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite Taza Research and include Source: MeteoSwiss. The data, analysis and artwork are under CC BY 4.0. See NOTICE.md."
+title: "Hourly winter temperatures on the Magadino plain, the Locarno slope and the Cimetta ridge, Ticino, 2018/19 to 2025/26"
+type: dataset
+authors:
+  - name: "Taza Research"
+    website: "https://taza.ae/research/"
+version: "1.0.0"
+date-released: 2026-12-29
+url: "https://taza.ae/research/satellite/ticino-winter-temperatures/"
+repository-code: "https://github.com/taza-ae/ticino-winter-temperatures"
+abstract: "The Cimetta station in Ticino, Switzerland, recorded a higher hourly mean temperature than Magadino / Cadenazzo in 112 consecutive comparisons across New Year 2022. The largest lead for Cimetta was 13.7 °C in the hour ending at 09:00 CET on 1 January. Taza Research matched 51,984 hourly observations from three stations over eight winters and checked the peak hour against 18 ten-minute readings. The stations are separated horizontally and cannot establish a vertical temperature profile."
+license: CC-BY-4.0
+keywords: ["Switzerland", "Ticino", "Magadino", "Cadenazzo", "Locarno", "Cimetta", "air temperature", "winter", "hourly observations", "MeteoSwiss", "SwissMetNet", "Taza Research"]

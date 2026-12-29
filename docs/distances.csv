@@ -1,0 +1,4 @@
+first,second,horizontal_km,elevation_difference_m,source
+MAG,OTL,11.3,164,Source: MeteoSwiss
+MAG,CIM,11.8,1458,Source: MeteoSwiss
+OTL,CIM,3.2,1294,Source: MeteoSwiss

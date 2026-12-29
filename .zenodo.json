@@ -1,0 +1,43 @@
+{
+  "title": "Hourly winter temperatures on the Magadino plain, the Locarno slope and the Cimetta ridge, Ticino, 2018/19 to 2025/26",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Taza Research",
+      "type": "organizational"
+    }
+  ],
+  "version": "v1.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Switzerland",
+    "Ticino",
+    "Magadino",
+    "Cadenazzo",
+    "Locarno",
+    "Cimetta",
+    "air temperature",
+    "winter",
+    "hourly observations",
+    "MeteoSwiss",
+    "SwissMetNet",
+    "Taza Research"
+  ],
+  "description": "<p>The Cimetta station in Ticino, Switzerland, recorded a higher hourly mean temperature than Magadino / Cadenazzo in 112 consecutive comparisons across New Year 2022. The largest lead for Cimetta was 13.7 °C in the hour ending at 09:00 CET on 1 January. Taza Research matched 51,984 hourly observations from three stations over eight winters and checked the peak hour against 18 ten-minute readings. The stations are separated horizontally and cannot establish a vertical temperature profile.</p><p>Explore the hourly observations and the effect of changing the minimum difference at <a href=\"https://taza.ae/research/satellite/ticino-winter-temperatures/\">Taza Research</a>. The <a href=\"https://taza.ae/research/satellite/ticino-winter-temperatures/it/\">Italian edition</a> includes the same calculations, tables and publication graphics.</p><p>The sample comprises all 17,328 hours on 722 December, January and February dates across 2018/19 to 2025/26. The archive pairs air temperature 2 m above ground at Magadino / Cadenazzo (MAG, 203 m), Locarno / Monti (OTL, 367 m) and Cimetta (CIM, 1,661 m). The ridge led on 304 dates in the hour ending at 08:00 and on 38 dates in the hour ending at 15:00 CET. All 38 were among the 304. These hours were selected after comparing all 24 end times. At a minimum difference of 1 °C, the longest qualifying sequence changes to 91 hourly means in December 2023.</p><p>Included are the source extracts, hourly and daily tables, 1,171 sequences across four cutoffs, a full matrix for each of 576 ordered hour pairs, an independent check of the hourly means against ten-minute values for the peak hour, bilingual interactive pages and six editable figures. Reported hourly means cannot establish that conditions held at every instant. This comparison cannot establish an inversion at a particular location or a regional climate trend.</p><p>Source: MeteoSwiss, SwissMetNet. Taza Research selected and aligned the records, calculated the differences and created the tables, analysis and artwork. Data, text and graphics are available under CC BY 4.0. Code is under MIT. Please credit both the data provider and Taza Research, link the licence and note any changes. No endorsement is implied.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/research/satellite/ticino-winter-temperatures/",
+      "relation": "isDescribedBy"
+    },
+    {
+      "identifier": "https://taza.ae/research/satellite/ticino-winter-temperatures/it/",
+      "relation": "isDescribedBy"
+    },
+    {
+      "identifier": "https://data.geo.admin.ch/api/stac/v1/collections/ch.meteoschweiz.ogd-smn",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ]
+}
