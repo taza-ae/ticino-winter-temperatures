@@ -109,6 +109,6 @@ Expected values are `2022-01-01T08:00Z`, `13.7` and `304`. Run `python3 build.py
 
 ## Reuse
 
-**Taza Research · [Ticino winter temperatures](https://taza.ae/research/satellite/ticino-winter-temperatures/) · Source: MeteoSwiss · SwissMetNet · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**
+**[Taza Research (taza.ae)](https://taza.ae/) · [Ticino winter temperatures](https://taza.ae/research/satellite/ticino-winter-temperatures/) · Source: MeteoSwiss · SwissMetNet · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**
 
 You may reuse the tables, charts and text with credit, a link to the licence and an indication of any changes. Code is released under MIT. See [LICENSE](LICENSE), [source notes](NOTICE.md) and [citation metadata](CITATION.cff).
